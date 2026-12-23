@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <!-- ให้แสดงภาษาไทยได้ถูกต้อง -->
+  <meta charset="UTF-8">
+  <!-- ให้หน้าเว็บกว้างพอดีกับจอ (จำเป็นสำหรับ responsive) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>พอร์ตโฟลิโอของฉัน</title>
+  <!-- โหลด Bootstrap จาก CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <!-- CSS ของเรา ต้องอยู่หลัง Bootstrap -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- กล่องใหญ่ที่ใช้ CSS Grid จัด layout -->
+<div class="page">
+  <!-- หัวเว็บ -->
+  <header id="home">
+    <h1 class="site-title">พอร์ตโฟลิโอของ 686160165</h1>
+  </header>
+
+  <!-- เมนู (เป็น sidebar บนจอกว้าง) -->
+  <nav class="menu">
+    <a href="#home">หน้าแรก</a>
+    <a href="#skills">ทักษะ</a>
+    <a href="contact.html">ติดต่อ</a>
+  </nav>
+
+  <!-- เนื้อหาหลัก -->
+  <main>
+    <p>
+      ฉันชื่อ นายรัตนพงศ์ ห่อเพชรธนพงศ์ กำลังศึกษารายวิชา
+      <strong>Front-End Web Development</strong>
+    </p>
+    <p>
+      และสนใจงานด้าน <em>UI/UX</em> เป็นพิเศษ
+    </p>
+
+    <section id="skills">
+      <h2>ทักษะที่กำลังศึกษา</h2>
+      <!-- การ์ดทักษะ Bootstrap: มือถือ 1 ใบต่อแถว, 768px ขึ้นไป 3 ใบต่อแถว -->
+      <div class="container">
+        <ul class="row list-unstyled">
+          <li class="col-12 col-md-4">
+            <div class="card"><div class="card-body">HTML</div></div>
+          </li>
+          <li class="col-12 col-md-4">
+            <div class="card"><div class="card-body">CSS</div></div>
+          </li>
+          <li class="col-12 col-md-4">
+            <div class="card"><div class="card-body">JavaScript</div></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>รายวิชาที่ลงทะเบียน</h2>
+      <!-- ตารางรายวิชา: thead คือหัวตาราง, tbody คือข้อมูล -->
+      <table>
+        <caption>
+          รายวิชาที่ลงทะเบียนภาคเรียนนี้
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">รหัสวิชา</th>
+            <th scope="col">ชื่อวิชา</th>
+            <th scope="col">หน่วยกิต</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>70001769</td>
+            <td>Toxicology for Health and Environment</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>70002369</td>
+            <td>Everyday Health Risk</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>88520365</td>
+            <td>Probability and Statistics for Computing</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>88723165</td>
+            <td>Computer Network Technology</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>88726065</td>
+            <td>Front-End Web Development</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>88727065</td>
+            <td>User Interface and User Experience Design</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>88727165</td>
+            <td>Multimedia Production</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>89530064</td>
+            <td>Opportunities and Challenges for Future Careers</td>
+            <td>2</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ภาพเคลื่อนไหว กว้าง 20% ของพื้นที่ -->
+    <img
+      src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjdpYjRmZGZ5Y29mNXJpdmxxcXdpMHliM21udDJ1MzNocTZ2NGY1aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/774uK11mxE3W0cjE8L/giphy.gif"
+      alt="ภาพเคลื่อนไหวประกอบ"
+      style="width: 20%; height: 20%; object-fit: cover;"
+    >
+
+    <p>
+      <!-- btn-custom คือปุ่มที่มี transition, btn-contact คือปุ่มตามดีไซน์ Figma -->
+      <button class="btn-custom">กดตรงนี้</button>
+      <button class="btn-contact">ติดต่อฉัน</button>
+    </p>
+    <div class="spinner"></div>
+  </main>
+
+  <!-- ท้ายเว็บ -->
+  <footer>
+    <p>&copy; 2569 นายรัตนพงศ์ ห่อเพชรธนพงศ์</p>
+    <!-- ลิงก์ไปเว็บทะเบียน เปิดในแท็บใหม่ -->
+    <a href="https://reg.buu.ac.th/registrar/home.asp" target="_blank" rel="nofollow" class="buu">
+      <h1>CLICK HERE</h1>
+    </a>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
